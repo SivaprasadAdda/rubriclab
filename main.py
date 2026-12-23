@@ -3,8 +3,16 @@
 # 1. Data
 import json
 
-with open("responses.json", "r", encoding="utf-8") as file:
-    responses = json.load(file)
+try:
+    with open("responses.json", "r", encoding = "utf-8") as file:
+        responses=json.load(file)
+except FileNotFoundError:
+    print("Error: the file was not found")
+    raise SystemExit(1)
+except json.JSONDecodeError as error:
+    print("Error: the file is not valid JSON")
+    print("check near line", error.lineno)
+    raise SystemExit(1)
 
 # 2. Functions
 def overall_average():
