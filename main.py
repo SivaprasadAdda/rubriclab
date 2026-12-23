@@ -49,3 +49,14 @@ print("Telugu average:", average_for("Telugu"))
 print("English average:", average_for("English"))
 print("Tamil average:", average_for("Tamil"))
 show_low_scores()
+
+report = {
+    "overall": overall_average(),
+    "telugu": average_for("Telugu"),
+    "english": average_for("English")
+}
+
+with open("report.json", "w", encoding="utf-8") as file:
+    json.dump(report, file, indent=4)
+
+print("Report saved.")
