@@ -1,14 +1,10 @@
 # RubricLab: stats for rated LLM responses
 
 # 1. Data
-responses = [
-    {"model": "Qwen3", "language": "English", "score": 4},
-    {"model": "Qwen3", "language": "Telugu", "score": 3},
-    {"model": "Qwen3", "language": "Telugu-English", "score": 2},
-    {"model": "Qwen3", "language": "Hindi", "score": 1},
-    {"model": "Qwen3", "language": "Telugu", "score": 4},
-]
+import json
 
+with open("responses.json", "r", encoding="utf-8") as file:
+    responses = json.load(file)
 
 # 2. Functions
 def overall_average():

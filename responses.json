@@ -1,0 +1,8 @@
+[
+    {"model": "Qwen3", "language": "English", "score": 4},
+    {"model": "Qwen3", "language": "Telugu", "score": 3},
+    {"model": "Qwen3", "language": "Telugu-English", "score": 2},
+    {"model": "Qwen3", "language": "Hindi", "score": 1},
+    {"model": "Qwen3", "language": "Telugu", "score": 4},
+    {"model": "Qwen3", "language": "Tamil", "score": 5}
+]
